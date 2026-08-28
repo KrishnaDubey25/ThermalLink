@@ -1,0 +1,6 @@
+{
+  "name": "THERMALINK — Data Centre Thermal Intelligence",
+  "description": "Intelligent thermal risk prediction, thermal margin forecasting, and energy optimization for heterogeneous data centre cooling systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
